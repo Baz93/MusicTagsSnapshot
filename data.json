@@ -123382,7 +123382,7 @@
     },
     {
         "path": "Navidrome/e/o/v/eovhj0rtnfe7lrf9.mp3",
-        "modified": 1790802028,
+        "modified": 1797140234,
         "hash": "3fab857ffb32033f35c040e9b066a418",
         "tags": [
             "APIC(path='dba7e15e6029e06b9016f805b7051630.jpg')",
@@ -123413,8 +123413,10 @@
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Artist Id', text=['a5f0f298-776a-4909-bc09-4fd56a680542'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Group Id', text=['3c3a5145-31b2-498d-a36e-74cbe3cc4c10'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Track Id', text=['a835f8aa-e2d3-456e-8dd4-aafc5b231442'])",
+            "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Work Id', text=['75e5cc01-ca13-4041-8c24-a598877a0d29'])",
             "TXXX(encoding=Encoding.UTF8, desc='Navidrome Id', text=['eovhj0rtnfe7lrf9'])",
             "TXXX(encoding=Encoding.UTF8, desc='SCRIPT', text=['Latn'])",
+            "TXXX(encoding=Encoding.UTF8, desc='WORK', text=['Meticulous Soul Devourment'])",
             "TXXX(encoding=Encoding.UTF8, desc='originalyear', text=['2016'])",
             "UFID(owner='http://musicbrainz.org', data=b'4e54ba38-7156-4aeb-8680-f9f2336084fd')"
         ]
@@ -214216,7 +214218,7 @@
     },
     {
         "path": "Navidrome/p/x/6/px69jwvllvjeo9mm.mp3",
-        "modified": 1790802028,
+        "modified": 1797140234,
         "hash": "915de5eba581531a7f75d352400aa468",
         "tags": [
             "APIC(path='dba7e15e6029e06b9016f805b7051630.jpg')",
@@ -214247,8 +214249,10 @@
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Artist Id', text=['a5f0f298-776a-4909-bc09-4fd56a680542'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Group Id', text=['3c3a5145-31b2-498d-a36e-74cbe3cc4c10'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Track Id', text=['d66d0993-7679-4dd9-a803-3cc5477df470'])",
+            "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Work Id', text=['d38fd7a2-325a-40d0-aa29-4262dfe6ffe1'])",
             "TXXX(encoding=Encoding.UTF8, desc='Navidrome Id', text=['px69jwvllvjeo9mm'])",
             "TXXX(encoding=Encoding.UTF8, desc='SCRIPT', text=['Latn'])",
+            "TXXX(encoding=Encoding.UTF8, desc='WORK', text=['Starspawn'])",
             "TXXX(encoding=Encoding.UTF8, desc='originalyear', text=['2016'])",
             "UFID(owner='http://musicbrainz.org', data=b'03140fa7-bde4-4b61-a472-120ee56a0ee3')",
             "USLT(encoding=Encoding.UTF8, text='Feel the bile churning away\\r\\nMold the substance\\r\\nTo send through the gate\\r\\n\\r\\nCosmic seas of fire traverse the void of space\\r\\nBringing human souls from another world\\r\\nManipulate the species from inside\\r\\nWatch them fight and kill\\r\\nTo build the mega-cemetery urns of the planet\\r\\nIn this lachrymose universe\\r\\nOf anfractuous dimensions\\r\\n\\r\\nNo death as known...\\r\\nOnly doorways...\\r\\n\\r\\nYou are the stargate')"
@@ -294002,7 +294006,7 @@
     },
     {
         "path": "Navidrome/z/o/p/zopnopbzs1nncxgp.mp3",
-        "modified": 1790802032,
+        "modified": 1797140234,
         "hash": "ec488527c9a470fcd451fb87885c8539",
         "tags": [
             "APIC(path='1037b08521c88440a9adf1f184d9a51a.jpg')",
@@ -294012,7 +294016,7 @@
             "TDRC(encoding=Encoding.UTF8, text=['1975-04-21'])",
             "TIPL(encoding=Encoding.UTF8, people=[['arranger', 'Benny Andersson'], ['arranger', 'Björn Ulvaeus'], ['arranger', 'Sven-Olof Walldoff'], ['engineer', 'Michael B. Tretow'], ['producer', 'Benny Andersson'], ['producer', 'Björn Ulvaeus']])",
             "TIT2(encoding=Encoding.UTF8, text=['Mamma Mia'])",
-            "TLAN(encoding=Encoding.UTF8, text=['eng', 'spa'])",
+            "TLAN(encoding=Encoding.UTF8, text=['eng'])",
             "TMCL(encoding=Encoding.UTF8, people=[['drums (drum set)', 'Roger Palm'], ['electric guitar', 'Finn Sjöberg'], ['bass guitar', 'Mike Watson'], ['cello', 'Kjell Bjurling'], ['cello', 'Olle Gustafsson'], ['violin', 'Anders Dahl'], ['violin', 'Gunnar Michols'], ['violin', 'Harry Teike'], ['violin', 'Inge Lindstedt'], ['violin', 'Krzysztof Zdrzalka'], ['violin', 'Sixten Strömvall'], ['viola', 'Håkan Roos'], ['viola', 'Nils Heie'], ['oboe', 'Lars-Erik Rönn'], ['additional guitar', 'Janne Schaffer'], ['guitar', 'Janne Schaffer'], ['marimba', 'Benny Andersson'], ['lead vocals', 'Agnetha Fältskog'], ['lead vocals', 'Frida']])",
             "TMED(encoding=Encoding.UTF8, text=['12\" Vinyl'])",
             "TPE1(encoding=Encoding.UTF8, text=['ABBA'])",
@@ -294036,7 +294040,7 @@
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Artist Id', text=['d87e52c5-bb8d-4da8-b941-9f4928627dc8'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Group Id', text=['5ee43a5f-94eb-3f0c-a1ec-e0476251d95f'])",
             "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Release Track Id', text=['f8e2b554-3b86-3fe8-bc08-f3a5778f659a'])",
-            "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Work Id', text=['e7b9f6da-027c-3f23-b6de-69705a15ec4d', '805100b4-c48c-4747-b5a7-a026a0e501b0'])",
+            "TXXX(encoding=Encoding.UTF8, desc='MusicBrainz Work Id', text=['e7b9f6da-027c-3f23-b6de-69705a15ec4d'])",
             "TXXX(encoding=Encoding.UTF8, desc='Navidrome Id', text=['zopnopbzs1nncxgp'])",
             "TXXX(encoding=Encoding.UTF8, desc='SCRIPT', text=['Latn'])",
             "TXXX(encoding=Encoding.UTF8, desc='WORK', text=['Mamma Mia'])",
